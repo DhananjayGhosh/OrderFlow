@@ -1,4 +1,7 @@
-﻿using InventoryService.Application.DTOs.Requests.Inventory;
+﻿
+// This is the InventoryController class, which is part of the InventoryService.API.Controllers namespace. It defines a set of endpoints for managing inventory products in an inventory service. The controller uses dependency injection to receive handlers for creating, retrieving, and updating inventory products.
+
+using InventoryService.Application.DTOs.Requests.Inventory;
 using InventoryService.Application.Features.Inventory.CreateInventoryProduct;
 using InventoryService.Application.Features.Inventory.GetAllInventoryProducts;
 using InventoryService.Application.Features.Inventory.GetInventoryProductById;
