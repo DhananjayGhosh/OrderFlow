@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/InventoryService/">
+    <Project Path="InventoryService.API/InventoryService.API.csproj" Id="1f839db9-eeee-41a4-ad59-b71766853f78" />
+    <Project Path="InventoryService.Application/InventoryService.Application.csproj" Id="ed29fc35-e9f6-4f54-9dee-1689d30c4662" />
+    <Project Path="InventoryService.Domain/InventoryService.Domain.csproj" Id="9cb31dd9-f62c-4d7b-9af9-900a6a97ce6f" />
+    <Project Path="InventoryService.Infrastructure/InventoryService.Infrastructure.csproj" Id="23ee9522-e7d2-42ed-8f64-89ea9ced05a6" />
+  </Folder>
+  <Folder Name="/Services/NotificationService/">
+    <Project Path="NotificationService.API/NotificationService.API.csproj" Id="903b12f0-7098-49b1-8b80-f9df6d1cb4a2" />
+    <Project Path="NotificationService.Application/NotificationService.Application.csproj" Id="f6e84821-0da8-4623-b0dc-ece53957808e" />
+    <Project Path="NotificationService.Domain/NotificationService.Domain.csproj" Id="225a4e98-bdab-465f-abf9-7720790e6711" />
+    <Project Path="NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" Id="a2ceec3c-4984-4bb6-b3d5-e2db37540e84" />
+  </Folder>
+  <Folder Name="/Services/OrderServices/">
+    <Project Path="OrderService.API/OrderService.API.csproj" />
+    <Project Path="OrderService.Application/OrderService.Application.csproj" />
+    <Project Path="OrderService.Domain/OrderService.Domain.csproj" />
+    <Project Path="OrderService.Infrastructure/OrderService.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="OrderFlow.Contracts/OrderFlow.Contracts.csproj" Id="b9289cd8-8b86-49b8-b016-3a218f534400" />
+</Solution>
